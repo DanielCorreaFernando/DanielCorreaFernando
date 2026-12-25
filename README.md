@@ -2,7 +2,7 @@
 
 ###
 
-<p data-importer="text" align="left">Estou em formação em Análise e desenvolvimento de sistemas, pela Unifatecie (EAD). <br>Sou apaixonado por tecnologia, por soluções critativas e ageis!<br>Tenho estudado novas tecnologias e já estou criando meus projetos com intuito real de solucionar problemas como: gestão empresarial! Também Aqui você poderá acompanhar um pouco do meu trabalho.</p>
+<p data-importer="text" align="left">Estou em formação em Análise e desenvolvimento de sistemas, pela Unifatecie (EAD). <br>Sou apaixonado por tecnologia, por soluções critativas e ageis!<br>Tenho estudado novas tecnologias e já estou criando meus projetos com intuito real de solucionar problemas como: gestão empresarial! Aqui você poderá acompanhar um pouco do meu trabalho.</p>
 
 ###
 
